@@ -1,0 +1,10 @@
+﻿{
+  "name": "crudarray",
+  "version": "1.0.0",
+  "description": "Node.js experiment: crudArray.js",
+  "main": "crudArray.js",
+  "type": "module",
+  "scripts": {
+    "start": "node crudArray.js"
+  }
+}
